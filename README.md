@@ -30,6 +30,18 @@ allowedRoots[] (Your local workspaces only)
 
 ---
 
+## Let Your Coding Agent Set It Up
+
+Paste this into **Antigravity, Claude Code, Codex, or Cursor** (works even with lightweight models):
+
+```text
+Run `curl -fsSL https://raw.githubusercontent.com/KlLLHunter/gemini-local-coder-mcp/main/docs/agent-setup.md`, read all of it, and set up gemini-local-coder-mcp for me.
+```
+
+Full step-by-step agent runbook: [`docs/agent-setup.md`](docs/agent-setup.md).
+
+---
+
 ## Step-by-Step Setup Guide
 
 ### Prerequisites
