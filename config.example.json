@@ -1,0 +1,38 @@
+{
+  "host": "127.0.0.1",
+  "port": 3847,
+  "publicBaseUrl": "",
+  "authMode": "both",
+  "allowedRoots": [
+    "C:\\path\\to\\your\\workspace"
+  ],
+  "shell": {
+    "enabled": true,
+    "defaultTimeoutMs": 60000,
+    "maxTimeoutMs": 300000,
+    "maxOutputBytes": 65536,
+    "shellPath": "powershell.exe"
+  },
+  "antigravity": {
+    "enabled": false,
+    "agentapiPath": "C:\\path\\to\\agentapi.bat"
+  },
+  "oauth": {
+    "allowedRedirectHosts": [
+      "gemini.google.com",
+      "vertexaisearch.cloud.google.com",
+      "business.gemini.google.com",
+      "accounts.google.com",
+      "localhost",
+      "127.0.0.1"
+    ],
+    "allowAnyHttpsRedirect": false,
+    "accessTokenTtlSec": 86400,
+    "refreshTokenTtlSec": 2592000
+  },
+  "tunnel": {
+    "mode": "local-cloudflared",
+    "sshHost": "my-vps",
+    "remoteCloudflaredPath": "$HOME/bin/cloudflared"
+  }
+}

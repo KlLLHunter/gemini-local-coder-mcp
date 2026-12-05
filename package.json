@@ -1,0 +1,21 @@
+{
+  "name": "gemini-local-coder-mcp",
+  "version": "1.0.0",
+  "description": "Streamable HTTP MCP server giving Google Gemini (Task mode / Custom Connectors) sandboxed local coding, shell, git, and Antigravity session bridge tools.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsc -p tsconfig.json && node dist/index.js",
+    "test": "node --test dist/test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
